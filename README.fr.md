@@ -91,6 +91,20 @@ Si vous avez installé une version précédente, remplacez le fichier par le nou
 
 ## Installer
 
+### Option 1 (recommandée) : l'installeur
+
+1. Téléchargez [`HNCS-Installer.zip`](https://github.com/ThomasHMD/hncs-lightroom-profile/releases/latest/download/HNCS-Installer.zip) et décompressez-le.
+2. Double-cliquez sur l'installeur de votre système :
+   - **macOS** : `install-mac.command`. La première fois, macOS peut refuser car le script n'est pas signé : clic droit sur le fichier, **Ouvrir**, puis **Ouvrir** encore.
+   - **Windows** : `install-windows.bat`. Si SmartScreen le bloque, cliquez sur **Informations complémentaires**, puis **Exécuter quand même**.
+3. Quittez complètement Lightroom Classic et relancez-le.
+
+L'installeur ne demande ni mot de passe administrateur ni internet. Il copie les deux profils dans le dossier Camera Raw de votre compte, et, sous macOS, le module Lightroom dans le dossier `Modules` de Lightroom, que Lightroom charge tout seul au démarrage. Il fait la même chose que les étapes manuelles ci-dessous, et une ancienne copie du module part dans la Corbeille. Le module ne fonctionne que sous macOS pour l'instant : l'installeur Windows ne copie que les profils. Le module est facultatif et demande `exiftool` (voir [Module Lightroom](#module-lightroom-facultatif)).
+
+Si vous aviez déjà ajouté le module par **Fichier ▸ Gestionnaire de modules externes ▸ Ajouter** depuis un autre dossier, retirez-le de là, pour ne pas l'avoir en double.
+
+### Option 2 : installer à la main
+
 Le profil va dans le dossier **utilisateur** de Camera Raw. Pas dans le dossier de l'application, pas dans le dossier système.
 
 1. Quittez Lightroom Classic.

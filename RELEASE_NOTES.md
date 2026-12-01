@@ -1,3 +1,32 @@
+# v2.2.1: one-double-click installer (Mac and Windows), profile and module unchanged / installeur en un double-clic (Mac et Windows), profil et module inchangés
+
+*🇫🇷 Version française plus bas.*
+
+**New: `HNCS-Installer.zip`.** Unzip it and double-click `install-mac.command` (macOS) or `install-windows.bat` (Windows). It copies the two profiles (and, on macOS, the Lightroom module) into your user account, then you restart Lightroom. No administrator password, no internet. The profile (still 2.2) and the module (still 1.2.0) are exactly the same files as in v2.2.0: the `.dcp` and `HNCS-Lightroom-module.zip` of this release have the same SHA-256 as before.
+
+- The installer puts the two `.dcp` in the Camera Raw profiles folder of your account and the folder `reglages-x2d.lrplugin` in the Lightroom `Modules` folder, which Lightroom loads at startup (macOS only: the module does not run on Windows yet, so the Windows installer copies the profiles only). An older copy of the module is moved to the Trash.
+- The script is not signed. On a Mac, the first time: right-click ▸ Open. On Windows, if SmartScreen blocks it: More info ▸ Run anyway. Both scripts are short and readable if you want to check them first.
+- If you had added the module before with File ▸ Plug-in Manager ▸ Add from another folder, remove it there, so that it does not appear twice.
+- Tested on macOS (new install, update over an existing install, missing file). The Windows script was written with care but **not run on Windows**.
+- The manual install in the README is still there (option 2).
+
+SHA-256:
+- `HNCS-Installer.zip`: `db62289bd2c8a7bd06d6d91b86e511b166d5f2f11325884395bd7313f7abe4f9` (rebuilt identically by `tools/build_installer.sh`)
+
+---
+
+## 🇫🇷 En français
+
+**Nouveau : `HNCS-Installer.zip`.** Décompressez-le et double-cliquez sur `install-mac.command` (macOS) ou `install-windows.bat` (Windows). Il copie les deux profils (et, sous macOS, le module Lightroom) dans votre compte, puis vous relancez Lightroom. Ni mot de passe administrateur, ni internet. Le profil (toujours 2.2) et le module (toujours 1.2.0) sont exactement les mêmes fichiers que dans la v2.2.0 : les `.dcp` et `HNCS-Lightroom-module.zip` de cette release ont le même SHA-256 qu'avant.
+
+- L'installeur place les deux `.dcp` dans le dossier de profils Camera Raw de votre compte et le dossier `reglages-x2d.lrplugin` dans le dossier `Modules` de Lightroom, que Lightroom charge au démarrage (macOS seulement : le module ne fonctionne pas encore sous Windows, l'installeur Windows ne copie donc que les profils). Une ancienne copie du module part dans la Corbeille.
+- Le script n'est pas signé. Sur Mac, la première fois : clic droit ▸ Ouvrir. Sous Windows, si SmartScreen le bloque : Informations complémentaires ▸ Exécuter quand même. Les deux scripts sont courts et lisibles si vous voulez les relire avant.
+- Si vous aviez déjà ajouté le module par Fichier ▸ Gestionnaire de modules externes ▸ Ajouter depuis un autre dossier, retirez-le de là, pour ne pas l'avoir en double.
+- Testé sous macOS (première installation, mise à jour par-dessus, fichier manquant). Le script Windows a été écrit avec soin mais **n'a pas été lancé sous Windows**.
+- L'installation à la main du README reste disponible (option 2).
+
+---
+
 # v2.2.0: truer oranges and reds in the profile, better brightness in the Lightroom module / oranges et rouges plus justes dans le profil, meilleure luminosité dans le module Lightroom
 
 *🇫🇷 Version française plus bas.*
